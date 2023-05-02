@@ -7,5 +7,12 @@
 
 
 ## Class 소개
-![]()
+<div align="center">
+  <img src="" >
+</div>
+
 - <b>Latest Data Feeding Activity</b>는 다음과 같이 동작합니다.
+
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/activity/predictor-activity-latest.png?raw=true" >
+</div>
