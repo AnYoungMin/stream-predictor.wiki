@@ -1,0 +1,10 @@
+# DataSink
+※구현 모듈명: predictor.src.stream_pipeline.data_sink
+## 주요 기능
+- 파이프라인을 거쳐 나온 PredictionResult 스트림을 Sink Kafka Topic으로 전송합니다.
+![]()
+
+## Class 소개
+![]()
+- _```AgentBasedDataSink```_: 상속된 _```LeafFilter```_ 에 내장된 _```Agent```_ 로 ```PredictionResult```를 수신하고 output_pipe를 sink_pipe로서 결과를 전달합니다. <b>AgentBasedDataSink의 Data Processing Activity</b>는 다음과 같습니다.
+![]()
