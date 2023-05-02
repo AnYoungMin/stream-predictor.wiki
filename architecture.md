@@ -18,12 +18,23 @@
   <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/class/predictor-class-renewalevent.png?raw=true" >
 </div>
 
+- Model Context Renewal Event Processing 관련 시퀀스 다이어그램은 다음과 같습니다.
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/sequence/predictor-sequence-contextrenewal.png?raw=true" >
+</div>
+
 # Prediction Pipeline Component
 <div align="center">
   <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/predictor-predictionpipeline-diagram.png?raw=true" >
 </div>
+
 - 데이터 소스로부터 실시간 데이터 스트림을 받아 데이터 싱크에 예측 결과를 전달합니다.
 - Prediction Pipeline 관련 클래스 다이어그램은 다음과 같습니다.
 <div align="center">
   <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/class/predictor-class-predictionpipeline.png?raw=true" >
+</div>
+
+- Prediction Pipeline 관련 시퀀스 다이어그램은 다음과 같습니다.
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/sequence/predictor-sequence-renewpipeline.png?raw=true" >
 </div>
