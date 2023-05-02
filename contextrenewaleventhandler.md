@@ -7,5 +7,8 @@
 
 
 ## Class 소개
-![]()
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/class/predictor-class-contextrenewaleventhandler.png?raw=true" >
+</div>
+
 - 파이썬 __call__을 이용하여 Callable Object로 구현하였습니다.
