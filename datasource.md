@@ -7,6 +7,11 @@
 ![]()
 
 ## Class 소개
-![]()
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/class/predictor-class-datasource.png?raw=true" >
+</div>
+
 - _```AgentBasedDataSource```_: 상속된 _```LeafFilter```_ 에 내장된 _```Agent```_ 로 ```SensorData```를 수집하고 검증 및 변환합니다. 변환된 ```PointOfTimeSeries```는 해당 feature_id에 따라 그 데이터를 필요로 하는 Pipeline으로 Forwarding합니다. <b>AgentBasedDataSource의 Data Processing Activity</b>는 다음과 같습니다.
-![]()
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/activity/predictor-activity-agentbaseddatasource.png?raw=true" >
+</div>
