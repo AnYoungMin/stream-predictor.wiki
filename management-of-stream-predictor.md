@@ -1,6 +1,7 @@
 # Management of Stream Predictor
 - 다음 항목에서는 ```Stream-Predictor```를 운용 관리하는 매뉴얼에 대해 다룹니다.
 
+컨테이너 기반 Stream-Predictor 실행
 ## 0. 전제조건
 - Kafka Cluster가 생성되어 있어야합니다. [Management of Kafka](https://github.com/AnYoungMin/stream-predictor/wiki/management-of-kafka)를 참조하기 바랍니다.
 
