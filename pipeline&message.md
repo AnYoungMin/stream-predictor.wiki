@@ -7,11 +7,13 @@
 - 현재 시계열 예측을 위해 전처리는 minmax scaling, timesereis windowing, missing value replacing를 진행하고 있습니다.
 - 후처리에는 timeseries minmax descaling이 존재합니다.
 - Pipeline 내의 Filter끼리 주고받는 메시지 포맷은 ```message```모듈에 미리 정의되어 있으며 Kafka Broker를 사용하는 AioKafkaAgent기반 Pipeline은 Json 직렬화된 포맷으로 메시지가 전달됩니다.
-
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/predictor-pipeline-diagram.png?raw=true" >
+</div>
 
 ## Class 소개
 <div align="center">
-  <img src="" >
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/class/predictor-class-message.png?raw=true" >
 </div>
 
 - ```SensorData``` : 외부 데이터 소스로부터 읽어오는 데이터 포맷입니다. 파이프라인에 흘러들어갈 메시지 값 검증에도 사용됩니다.
