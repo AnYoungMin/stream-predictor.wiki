@@ -18,4 +18,4 @@ docker run -d --network=host --restart=always -e KAFKA_BOOTSTRAP_SERVER="{KAFKA 
 $ curl -X GET 'http://{sse-server배포된 주소}:5000/prediction/{SENSOR_ID}/latest'
 ```
 ### 추가 정보
-https://github.com/AnYoungMin/stream-predictor
+https://github.com/AnYoungMin/prediction-result-sse-server
