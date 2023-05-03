@@ -34,7 +34,7 @@
   <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/class/predictor-class-predictionpipeline.png?raw=true" >
 </div>
 
-- Prediction Pipeline 관련 시퀀스 다이어그램은 다음과 같습니다.
+- 소스 데이터로부터 시계열 예측 생성까지 파이프라인 흐름은 다음과 같습니다. 
 <div align="center">
-  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/sequence/predictor-sequence-renewpipeline.png?raw=true" >
+  <img src="" >
 </div>
