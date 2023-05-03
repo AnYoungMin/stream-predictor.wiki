@@ -7,5 +7,5 @@
 
 ### 1. Stream-Predictor 생성
 ```
-docker run -d --net host --restart=always -e KAFKA_BOOTSTRAP_SERVER="{KAFKA BROKER 주소 및 포트}" -e KAFKA_CONTEXT_RENEWAL_TOPIC={KAFKA_CONTEXT_RENEWAL_TOPIC} -e KAFKA_SOURCE_TOPIC={SensorDataConnector의 TOPIC NAME}  -e KAFKA_SINK_TOPIC={예측 결과를 전달할 토픽 이름} -v {직렬화된 context파일 저장할 호스트 볼륨 경로}:/var/cache/context --name predictor youngminan/predictor:0.0.3
+docker run -d --net host --restart=always -e KAFKA_BOOTSTRAP_SERVER="{KAFKA BROKER 주소 및 포트}" -e KAFKA_CONTEXT_RENEWAL_TOPIC={KAFKA_CONTEXT_RENEWAL_TOPIC} -e KAFKA_SOURCE_TOPIC={SensorDataConnector의 TOPIC NAME}  -e KAFKA_SINK_TOPIC={예측 결과를 전달할 토픽 이름} -v {직렬화된 context파일 저장할 호스트 볼륨 경로}:/var/cache/context --name predictor youngminan/predictor:0.0.2
 ```
