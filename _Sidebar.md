@@ -31,3 +31,10 @@
       <li><a href="https://github.com/AnYoungMin/stream-predictor/wiki/model">Model</a></li>
     </ul>
   </li>
+  <li>
+    <h1>Etc</h1>
+    <ul>
+      <li><a href="https://github.com/AnYoungMin/stream-predictor/wiki/application-runtime">Application Runtime</a></li>
+      <li><a href="https://github.com/AnYoungMin/stream-predictor/wiki/package-diagram">Package Diagram</a></li>
+    </ul>
+  </li>
