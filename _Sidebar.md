@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/AnYoungMin/stream-predictor/wiki/stream-predictor">Stream Predictor</a></h1>
+<h1><a href="https://github.com/AnYoungMin/stream-predictor/wiki/home">Stream Predictor</a></h1>
 <h1><a href="https://github.com/AnYoungMin/stream-predictor/wiki/architecture">Architecture</a></h1>
 <h1>Context Renewal Event Processing</h1>
 <ul>
