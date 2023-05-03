@@ -7,10 +7,13 @@
 - ```model``` 공유 라이브러리는 Pytorch 모델만을 사용합니다.
 <b>- ※Note: 현재 ```model```은 ```LSTM```, ```ScalingStrategy```는 minmax만 제공됩니다.</b>
 - <b>ModelContext의 state</b>는 다음과 같이 변화합니다.
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/state/predictor-state-context.png?raw=true" >
+</div>
 
 ## Class 소개
 <div align="center">
-  <img src="" >
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/class/predictor-class-modelcontext.png?raw=true" >
 </div>
 
 - ```Variable``` : 모델 생성에 투입된 단일 변수의 feature_id와 scaling여부, scaling 전략과 그 값을 담습니다. 현재 scaling_strategy는 minmax만 지원합니다.
