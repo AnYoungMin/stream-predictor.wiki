@@ -21,7 +21,7 @@
 ### Docker Container로 실행하는 경우
 - 이미지 가져오기
 ```shell
-$ docker pull youngminan/predictor
+$ docker pull youngminan/predictor:0.0.2
 ```
 - (optional) nightly build
 ```shell
@@ -30,7 +30,7 @@ $ docker build -t {IMAGE TAG} .
 
 - run<br>
 ```shell
-$ docker run -d --net host --restart=always -e KAFKA_BOOTSTRAP_SERVER="{KAFKA_BROKER}" -e KAFKA_CONTEXT_RENEWAL_TOPIC={CONTEXT_RENEWAL_TOPIC} -e KAFKA_SOURCE_TOPIC={DATA_STREAM_SOURCE_TOPIC}  -e KAFKA_SINK_TOPIC={PREDICTION_RESULT_SINK_TOPIC}  -v {HOST_VOLUME_FOR_CACHING_CONTEXTS}:/var/cache/context --name {CONTAINER_NAME} youngminan/predictor
+$ docker run -d --net host --restart=always -e KAFKA_BOOTSTRAP_SERVER="{KAFKA_BROKER}" -e KAFKA_CONTEXT_RENEWAL_TOPIC={CONTEXT_RENEWAL_TOPIC} -e KAFKA_SOURCE_TOPIC={DATA_STREAM_SOURCE_TOPIC}  -e KAFKA_SINK_TOPIC={PREDICTION_RESULT_SINK_TOPIC}  -v {HOST_VOLUME_FOR_CACHING_CONTEXTS}:/var/cache/context --name {CONTAINER_NAME} youngminan/predictor:0.0.2
 ```
 
 
