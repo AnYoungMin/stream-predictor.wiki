@@ -4,7 +4,9 @@
 - LeafFilter의 일종으로 Source Kafka Topic로부터 Sensor Data를 읽어옵니다.
 - Sensor Data 스트림 입력값마다 필요로하는 파이프라인들에게 Forwarding시켜줍니다.
 - Sensor Data를 데이터 프로세싱하기 위해 PointOfTimeSeries로 변환하는 Facade 역할도 수행합니다.
-![]()
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/predictor-datasource-diagram.png?raw=true" width="700">
+</div>
 
 ## Class 소개
 <div align="center">
