@@ -38,3 +38,10 @@
       <li><a href="https://github.com/AnYoungMin/stream-predictor/wiki/package-diagram">Package Diagram</a></li>
     </ul>
   </li>
+</ul>
+<h1><a href="https://github.com/AnYoungMin/stream-predictor/wiki/integration">Integration Manual</a></h1>
+<ul>
+  <li><a href="https://github.com/AnYoungMin/stream-predictor/wiki/management-of-kafka">Management of Kafka</a></li>
+  <li><a href="https://github.com/AnYoungMin/stream-predictor/wiki/management-of-stream-predictorr">Management of Stream-Predictor</a></li>
+  <li><a href="https://github.com/AnYoungMin/stream-predictor/wiki/management-of-prediction-result-sse-server">Management of Prediction-Result-SSE-Server</a></li>
+</ul>
