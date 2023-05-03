@@ -4,7 +4,10 @@
 - feature_id 별로 등록된 파이프라인을 유지합니다.
 - 파이프라인 갱신 요청을 받으면 기존 파이프라인을 해제하고, 새로운 파이프라인을 생성해서 교체합니다.
 - Data Source에서 각 파이프라인에 흘러보낼 데이터의 Forwarding Rule을 관리합니다.
-
+- <b>renew pipeline sequence</b>는 다음과 같습니다.
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/sequence/predictor-sequence-renewpipeline.png?raw=true" >
+</div>
 
 ## Class 소개
 <div align="center">
