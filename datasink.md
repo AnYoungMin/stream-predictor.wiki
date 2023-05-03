@@ -2,7 +2,10 @@
 ※구현 모듈명: predictor.src.stream_pipeline.data_sink
 ## 주요 기능
 - 파이프라인을 거쳐 나온 PredictionResult 스트림을 Sink Kafka Topic으로 전송합니다.
-![]()
+<div align="center">
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/predictor-datasink-diagram.png?raw=true" width="700" >
+</div>
+
 
 ## Class 소개
 <div align="center">
