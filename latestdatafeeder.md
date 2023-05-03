@@ -8,7 +8,7 @@
 
 ## Class 소개
 <div align="center">
-  <img src="" >
+  <img src="https://github.com/AnYoungMin/stream-predictor/blob/master/docs/image/class/predictor-class-latestdatafeederpng.png?raw=true" >
 </div>
 
 - <b>Latest Data Feeding Activity</b>는 다음과 같이 동작합니다.
