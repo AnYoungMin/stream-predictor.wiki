@@ -1,4 +1,4 @@
-# Kafka
+# Management of Kafka
 - 다음 항목에서는 Docker Host를 가진 Single-Node에서 ```Kafka```를 운용 관리하는 매뉴얼에 대해 다룹니다.
 
 ## 컨테이너 기반 Kafka Single-Node Cluster 생성
